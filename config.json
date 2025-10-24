@@ -1,0 +1,12 @@
+{
+  "name": "Police Car Detector",
+  "description": "YOLOv9 model for detecting police vehicles",
+  "version": "1.0.0",
+  "type": "coreml",
+  "classes": ["Normal-Cars", "Police_Car"],
+  "input_size": [320, 320],
+  "format": "mlpackage",
+  "model_file": "model.mlpackage",
+  "confidence_threshold": 0.5,
+  "iou_threshold": 0.45
+}
